@@ -1,0 +1,134 @@
+{
+  "n_rows": 100000,
+  "n_cols": 28,
+  "n_customers": 12500,
+  "exact_dups": 0,
+  "cust_score_changes": {
+    "1": 5208,
+    "2": 7262,
+    "3": 30
+  },
+  "target_pcts": {
+    "Poor": 29.0,
+    "Standard": 53.17,
+    "Good": 17.83
+  },
+  "h1_cramers_v": 0.4499,
+  "h1_cramers_v_cust": 0.5203,
+  "h2_eps_sq": 0.1945,
+  "h2_eps_sq_cust": 0.242,
+  "h3_rb": 0.5995,
+  "h3_rb_cust": 0.6004,
+  "leakage_audit": {
+    "random_acc": 0.7874,
+    "random_macro_f1": 0.7773,
+    "group_acc": 0.7053,
+    "group_macro_f1": 0.679
+  },
+  "models": [
+    {
+      "Model": "XGB_Tuned",
+      "Train_Acc": 0.727,
+      "Test_Acc": 0.7141,
+      "Macro_Precision": 0.6918,
+      "Macro_Recall": 0.6992,
+      "Macro_F1": 0.6941,
+      "Weighted_F1": 0.7149,
+      "ROC_AUC_OvR": 0.8662,
+      "Recall_Poor": 0.6664,
+      "Recall_Standard": 0.7518,
+      "Recall_Good": 0.6795
+    },
+    {
+      "Model": "RF_Tuned",
+      "Train_Acc": 0.7589,
+      "Test_Acc": 0.71,
+      "Macro_Precision": 0.6861,
+      "Macro_Recall": 0.7064,
+      "Macro_F1": 0.6928,
+      "Weighted_F1": 0.7121,
+      "ROC_AUC_OvR": 0.8601,
+      "Recall_Poor": 0.6709,
+      "Recall_Standard": 0.7278,
+      "Recall_Good": 0.7205
+    },
+    {
+      "Model": "RF_Baseline",
+      "Train_Acc": 0.8797,
+      "Test_Acc": 0.713,
+      "Macro_Precision": 0.6889,
+      "Macro_Recall": 0.6968,
+      "Macro_F1": 0.691,
+      "Weighted_F1": 0.7143,
+      "ROC_AUC_OvR": 0.8629,
+      "Recall_Poor": 0.6695,
+      "Recall_Standard": 0.7512,
+      "Recall_Good": 0.6697
+    },
+    {
+      "Model": "XGB_Baseline",
+      "Train_Acc": 0.8114,
+      "Test_Acc": 0.7048,
+      "Macro_Precision": 0.6826,
+      "Macro_Recall": 0.6813,
+      "Macro_F1": 0.6818,
+      "Weighted_F1": 0.7048,
+      "ROC_AUC_OvR": 0.864,
+      "Recall_Poor": 0.6778,
+      "Recall_Standard": 0.749,
+      "Recall_Good": 0.6172
+    },
+    {
+      "Model": "LR_Tuned",
+      "Train_Acc": 0.6576,
+      "Test_Acc": 0.6583,
+      "Macro_Precision": 0.6425,
+      "Macro_Recall": 0.6972,
+      "Macro_F1": 0.6519,
+      "Weighted_F1": 0.6618,
+      "ROC_AUC_OvR": 0.8149,
+      "Recall_Poor": 0.6864,
+      "Recall_Standard": 0.5905,
+      "Recall_Good": 0.8148
+    },
+    {
+      "Model": "LR_Baseline",
+      "Train_Acc": 0.665,
+      "Test_Acc": 0.667,
+      "Macro_Precision": 0.6493,
+      "Macro_Recall": 0.632,
+      "Macro_F1": 0.6373,
+      "Weighted_F1": 0.664,
+      "ROC_AUC_OvR": 0.8172,
+      "Recall_Poor": 0.5453,
+      "Recall_Standard": 0.7588,
+      "Recall_Good": 0.5919
+    }
+  ],
+  "best_model_name": "XGB_Tuned",
+  "severe_poor_as_good_pct": 6.86,
+  "top_features": [
+    "Credit_Mix_Ord",
+    "Credit_Mix_x_MinPay",
+    "Outstanding_Debt",
+    "Risk_Composite_Index",
+    "Interest_Rate",
+    "Month",
+    "Num_Credit_Inquiries",
+    "Num_Credit_Card",
+    "Min_Pay_Ord",
+    "Total_Credit_Accounts"
+  ],
+  "top_shap_features": [
+    "Credit_Mix_Ord",
+    "Outstanding_Debt",
+    "Month",
+    "Interest_Rate",
+    "Risk_Composite_Index",
+    "Num_Credit_Card",
+    "Delay_from_due_date",
+    "Credit_Mix_x_MinPay",
+    "Spend_Level_Ord",
+    "Changed_Credit_Limit"
+  ]
+}
